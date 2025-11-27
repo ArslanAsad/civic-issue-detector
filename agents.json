@@ -1,0 +1,13 @@
+[
+  {
+    "agent_name": "CivicIssueDetector",
+    "description": "An intelligent agent that analyzes text input to detect and classify civic issues (e.g., Waste, Roadblocks, Water) using NLP.",
+    "endpoint": "http://localhost:5001/api/civic-agent",
+    "supported_intents": [
+      "detect_issue",
+      "classify_complaint"
+    ],
+    "health_endpoint": "http://localhost:5001/health"
+  }
+]
+
